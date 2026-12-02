@@ -1,0 +1,32 @@
+schema = 1
+id = "unikraft"
+name = "Unikraft"
+version = "0.1.0"
+description = "Lenses for the unikraft CLI"
+host = "host.luau"
+
+[[lenses]]
+id = "instances"
+match = [
+	"unikraft instance ls*", "unikraft instance list*",
+	"unikraft instances ls*", "unikraft instances list*",
+	"unikraft vm ls*", "unikraft vm list*",
+	"unikraft vms ls*", "unikraft vms list*",
+	"unikraft * instance ls*", "unikraft * instance list*",
+	"unikraft * instances ls*", "unikraft * instances list*",
+	"unikraft * vm ls*", "unikraft * vm list*",
+	"unikraft * vms ls*", "unikraft * vms list*",
+]
+
+[[lenses]]
+id = "volumes"
+match = [
+	"unikraft volume ls*", "unikraft volume list*",
+	"unikraft volumes ls*", "unikraft volumes list*",
+	"unikraft vol ls*", "unikraft vol list*",
+	"unikraft vols ls*", "unikraft vols list*",
+	"unikraft * volume ls*", "unikraft * volume list*",
+	"unikraft * volumes ls*", "unikraft * volumes list*",
+	"unikraft * vol ls*", "unikraft * vol list*",
+	"unikraft * vols ls*", "unikraft * vols list*",
+]
